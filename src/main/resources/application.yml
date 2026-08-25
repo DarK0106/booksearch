@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: booksearch
+
+  datasource:
+    driver-class-name: oracle.jdbc.OracleDriver
+    url: jdbc:oracle:thin:@localhost:1521/XEPDB1
+    username: aifrica
+    password: aifrica1234
+
+  jpa:
+    database: oracle
+    hibernate:
+      # 테이블은 scripts/ddl.sql 로 직접 만들었으므로 Hibernate 가 건드리지 않도록 none
+      ddl-auto: none
+    show-sql: true
+    properties:
+      hibernate:
+        format-sql: true
